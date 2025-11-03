@@ -1,0 +1,72 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+#input1 {
+    display: flex;
+    margin: 1rem 1rem 0 0 ;
+    flex-direction: row;
+}
+
+#color1 {
+    background: 0 #E5E5E5 1rem;
+    border: 0;
+}
+#color-scheme1 {
+    flex-grow:1;
+
+}
+#color-scheme {
+    border-radius: 4px;
+    width: 100%;
+    
+    
+}
+#color-scheme, #color1 {
+    height: 2.625rem;
+    margin-left: 1rem;
+}
+#submit-btn{
+    margin-right: 1rem;
+    margin-left: 2rem;
+}
+
+#color2-and-hex {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+#color2 {
+    height: 100%;
+    display: flex;
+    margin: 1rem 0 0 ;
+    flex-direction: row;
+}
+
+#color2-2-1,#color2-2-2,#color2-2-3,#color2-2-4,#color2-2-5 { 
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+#color2-1, #color2-2, #color2-3, #color2-4, #color2-5 {
+    flex-grow: 1;
+}
+.hex { 
+    margin: auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    color:  #2B283A;
+}
+
+#submit-btn {
+    background-color: #FFFFFF ;
+    border: 1px solid #D1D5DB ;
+    border-radius: 4px;
+}
